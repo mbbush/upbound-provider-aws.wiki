@@ -15,7 +15,7 @@ config.go:
 route53 uses a custom extractor?
 
 generated kms_key_id
-* eventdatastore.cloudtrail
+* eventdatastore.cloudtrail *called id in docs*
 * trail.cloudtrail
 * group.cloudwatchlogs
 * cluster.docdb
@@ -26,14 +26,14 @@ generated kms_key_id
 * ontapfilesystem.fsx
 * component.imagebuilder
 * containerrecipe.imagebuilder
-* stream.kinesis
-* stream.kinesisvideo
-* geofencecollection.location
+* stream.kinesis            *called id in docs*
+* stream.kinesisvideo       *called id in docs*
+* geofencecollection.location *a key identifier*
 * tracker.location
 * cluster.rds
 * clusteractivitystream.rds
 * dbautomatedbackupsreplication.rds
-* dbsnapshotcopy.rds
+* dbsnapshotcopy.rds        *called id in docs*
 * cluster.redshift
 * snapshotcopygrant.redshift
 * redshiftserverlessnamespace.redshiftserverless
@@ -41,5 +41,5 @@ generated kms_key_id
 * object.s3
 * domain.sagemaker
 * notebookinstance.sagemaker
-* secret.secretsmanager
+* secret.secretsmanager     *arn or id*
 * database.timestreamwrite
